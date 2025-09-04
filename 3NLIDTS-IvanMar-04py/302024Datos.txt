@@ -1,0 +1,7 @@
+Nombres: Ivan Zahir
+Apellidos: Mar Huerta
+Edad: 19 anos
+Estatura: 175
+Telefonos: 9613605050
+Genero: Hombre
+
